@@ -91,7 +91,7 @@ Example: This will delete any grids that are not owned by any faction.
 ## Entities
 The entities base command is used to manipulate entities in the game world. The `Find` argument is usually used to find an entity's ID which can then be used with the other commands; `stop` and `delete`. `Refresh` can be used to refresh all entities in visual range of the user.
 ```
-!entities <Argument> (Condition) <Value>
+!entities <Argument> (Value)
 ```
 
 ### Definitions
