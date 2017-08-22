@@ -1,7 +1,7 @@
 
 # Essential Commands
 This is a list of essentials commands. Each command with it's arguments will be briefly introduced followed by examples of usage.
-A command will always start with the exclamation sign with by a base command followed by arguments and conditions.
+A command will always start with the exclamation sign with a base command followed by arguments and conditions.
 ```
 ![BaseCommand] <Argument> <Condition> <Value>
 ```
