@@ -1,3 +1,47 @@
+
+# Essential Commands
+This is a list of essentials commands. Each command with it's arguments will be briefly introduced followed by examples of usage.
+A command always start with the exclamation sign with by a base command followed by arguments.
+```
+![BaseCommand] <Argument1> <Argument2> [Target1] [Target2] [Argument...]
+```
+Commands can be typed in the Torch Console for server hosts or in the chat for players on the server. Additionally the commands can also be typed in the Torch chat interface.
+
+One should always remember that these commands are powerfull tools that affect blocks and grids on a serverwide scale and should be used with caution.
+
+## Blocks 
+The blocks base command is used in manipulating blocks current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type of subtype name is used.
+
+```
+!blocks <State> <SearchType> <TypeName>
+```
+### Definitions
+
+* **State** - State is the desired state you wish to se the blocks in; on or off.
+* **SearchType** - Searchtype is the type of search type you want to filter the blocks down to; type or subtype.
+* **TypeName** - Name of the type of blocks you want to turn on or off, options to numerous to mention here.
+
+### Examples
+
+Example: Turning all landing gear blocks on.
+```
+!blocks on type LandingGear
+```
+Example: Turning all landing gear blocks of a specific subtype 'LargeBlockLandingGear' on.
+```
+!blocks on subtype LargeBlockLandingGea
+```
+Example: Turning all landing gear blocks off.
+```
+!blocks off type LandingGear
+```
+Example: Turning all landing gear blocks of a specific subtype 'LargeBlockLandingGear' off.
+```
+!blocks off subtype LargeBlockLandingGea
+```
+
+
+# Original Contribution by
 List of commands
 (All commands are typed using the Torch console or ingame using the chat feature.)
 (Remove the quotes when using the commands in the example section)
