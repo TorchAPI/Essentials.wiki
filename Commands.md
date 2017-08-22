@@ -61,4 +61,4 @@ Examples:
 
 "!Cleanup delete ownedby nobody"
 
-  --This will delete any grids that are not owned by any faction.
+  --This will delete any grids that are not owned by any player.
