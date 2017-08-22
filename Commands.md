@@ -221,3 +221,33 @@ Examples:
   --This will delete the entity with the entityid number given.
     Lost your ship, but don't want it anymore?
     Find your entityid and use this command to remove it from existence.
+
+
+Player Commands:
+
+"!say"			//Say a message as the server.
+"!tp"			//Teleport from here to there.
+"!w"			//Send a private message to another player. (whisper)
+"!kick"			//Kick a player from the server. (Temporary ban, 20minutes or until server restart, !unban will not work on a kicked player)
+"!ban"			//Bans a player.
+"!unban"		//UnBans a player.
+"!motd"			//Shows the server's Message of the Day.
+
+
+Examples:
+
+None needed except teleport and whisper command?
+
+
+
+"!say This is a test"   //Message will show the sender as server.
+
+"!kick username"	//Kicks the user for 20 minutes or until server restart. (Temp ban)
+"!ban username"		//Bans user until unbanned.
+"!unban username"	//Unbans a banned user. Does not work with the temporary ban from !kick.
+
+
+"!tp me you"		//Teleports the user 'me' to the user 'you'
+"!tp you me"		//Reverse the names for opposite effect. Teleports the user 'you' to 'me'
+
+"!w username message"   //Sends a private message to the user.
