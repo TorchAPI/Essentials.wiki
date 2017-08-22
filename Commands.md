@@ -65,7 +65,7 @@ Do not type `!cleanup` by itself, it will delete all grids. Make sure your comma
   * `nosubtype <Value>` - Any grid that has no block that match the sub-type specified in `<Value>`. `<Value>` can be any sub-type name.
   * `blockslessthan <Value>` - with block counts less than this. `<Value>` can be any integer.
   * `blocksgreaterthan <Value>` - with block counts greater than this. `<Value>` can be any integer.
-  * `ownedby` - owned by the matching name.
+  * `ownedby` - owned by the matching name. `<Value>` can be any owner name including 'nobody'.
 
 
 ### Examples
