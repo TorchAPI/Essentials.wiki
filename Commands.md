@@ -29,7 +29,7 @@ Example: Turning all landing gear blocks on.
 ```
 Example: Turning all landing gear blocks of a specific subtype 'LargeBlockLandingGear' on.
 ```
-!blocks on subtype LargeBlockLandingGea
+!blocks on subtype LargeBlockLandingGear
 ```
 Example: Turning all landing gear blocks off.
 ```
@@ -37,11 +37,11 @@ Example: Turning all landing gear blocks off.
 ```
 Example: Turning all landing gear blocks of a specific subtype 'LargeBlockLandingGear' off.
 ```
-!blocks off subtype LargeBlockLandingGea
+!blocks off subtype LargeBlockLandingGear
 ```
 
 
-# Original Contribution by
+# Original Contribution by zombiethoughts
 List of commands
 (All commands are typed using the Torch console or ingame using the chat feature.)
 (Remove the quotes when using the commands in the example section)
