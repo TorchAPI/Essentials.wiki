@@ -1,25 +1,25 @@
 
 # Essential Commands
 This is a list of essentials commands. Each command with it's arguments will be briefly introduced followed by examples of usage.
-A command always start with the exclamation sign with by a base command followed by arguments and conditions.
+A command will always start with the exclamation sign with by a base command followed by arguments and conditions.
 ```
 ![BaseCommand] <Argument> <Condition> <Value>
 ```
 Commands can be typed in the Torch Console for server hosts or in the chat for players on the server. Additionally the commands can also be typed in the Torch chat interface.
 
-One should always remember that these commands are powerfull tools that affect blocks and grids on a serverwide scale and should be used with caution.
+One should always remember that these commands are powerful tools that affect blocks and grids on a serverwide scale and should be used with caution.
 
 ## Blocks 
-The blocks base command is used in manipulating blocks current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type of subtype name is used.
+The blocks base command is used in manipulating a block's current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type or subtype name is used.
 
 ```
 !blocks <State> <SearchType> <TypeName>
 ```
 ### Definitions
 
-* **State** - State is the desired state you wish to se the blocks in; on or off.
+* **State** - State is the desired state you wish to see the blocks in; on or off.
 * **SearchType** - Searchtype is the type of search type you want to filter the blocks down to; type or subtype.
-* **TypeName** - Name of the type of blocks you want to turn on or off, options to numerous to mention here.
+* **TypeName** - Name of the type of blocks you want to turn on or off, options too numerous to mention here.
 
 ### Examples
 
