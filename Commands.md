@@ -39,6 +39,31 @@ Example: Turning all landing gear blocks of a specific subtype 'LargeBlockLandin
 ```
 !blocks off subtype LargeBlockLandingGear
 ```
+## Cleanup 
+The cleanup base command is used to permanently delete (cleanup undesired) grids in the game world.
+
+**WARNING**
+
+Do not type `!cleanup` by itself, it will delete all grids. Make sure your commands are typed perfectly, or bad things will happen.
+
+```
+!blocks <Attribute> <Condition> <Value>
+```
+
+### Definitions
+
+* **Attribute** - Attribute is the attribute you want to give your cleanup. It is suggested to always use `scan` before you do a `delete` to avoid permanently deleting your favorite grids (Ships & Stations).
+  * `scan` - Find grids matching the given conditions. Returns the number of entities found in chat.
+  * `delete` - Permanently deletes grids matching the given conditions. Returns the number of entities deleted in chat.
+* **Condition** - The condition a grid should fulfill to be included in the cleanup.
+  * `hastype <Value>` - Any grid with block that match the type specified in `<Value>`. `<Value>` can be any type name.
+  * `notype <Value>` - Any grid that has no block that match the type specified in `<Value>`. `<Value>` can be any type name.
+  * `hassubtype <Value>` - Any grid that has a block that match the sub-type specified in `<Value>`. `<Value>` can be any sub-type name.
+  * `nosubtype <Value>` - Any grid that has no block that match the sub-type specified in `<Value>`. `<Value>` can be any sub-type name.
+  * `blockslessthan <Value>` - with block counts less than this. `<Value>` can be any integer.
+  * `blocksgreaterthan <Value>` - with block counts greater than this. `<Value>` can be any integer.
+  * `ownedby` - owned by the matching name.
+
 
 
 # Original Contribution by zombiethoughts
