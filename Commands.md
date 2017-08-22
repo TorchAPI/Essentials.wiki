@@ -106,3 +106,38 @@ Examples:
 "!Cleanup delete ownedby nobody"
 
   --This will delete any grids that are not owned by any player.
+
+-entities             //Manage entities
+
+   Arguments
+
+	"refresh"       //Resyncs all entities for the player running the command. (fixes item desync/mismatches too!)
+	"stop"          //Stops an entity from moving.
+	"delete"        //Deletes an entity.
+	"find"          //Find entities with the given text in their name.
+
+
+Examples:
+
+"!entities find grid"
+
+  --This will list all entities with the text "grid" in their name.
+    This is useful in listing all grids that haven't been renamed.
+    It's very useful when you name all your grids, so you can find grids you haven't named/made.
+
+"!entities find cargo"
+
+  --This command will find all entities with the text "cargo" in their name.
+    So if you renamed your Cargo Ship grid to something with cargo in the name, it would display the entity id of that grid.
+
+"!entities stop %number%" 
+
+  --This is useful when you have already found the entity id number from the previous find command.
+    Lets say you lost your ship, but it is still moving away from you.
+    This will allow you to stop the entity's movement, making it easier to catch up to.
+
+"!entities delete %number%"
+
+  --This will delete the entity with the entityid number given.
+    Lost your ship, but don't want it anymore?
+    Find your entityid and use this command to remove it from existence.
