@@ -9,7 +9,7 @@ Commands can be typed in the Torch Console for server hosts or in the chat for p
 One should always remember that these commands are powerful tools that affect blocks and grids on a server wide scale and should be used with caution.
 
 ## Blocks 
-The blocks base command is used to manipulating blocks current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type or subtype name is used.
+The blocks base command is used to manipulate a blocks current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type or subtype name is used.
 
 ```
 !blocks <State> (Condition) <Value>
