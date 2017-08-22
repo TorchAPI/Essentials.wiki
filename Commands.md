@@ -1,25 +1,25 @@
-
 # Essential Commands
 This is a list of essentials commands. Each command with it's arguments will be briefly introduced followed by examples of usage.
-A command will always start with the exclamation sign with a base command followed by arguments and conditions.
+A command always start with the exclamation sign with by a base command followed by arguments.
 ```
-![BaseCommand] <Argument> <Condition> <Value>
+![BaseCommand] <Argument1> <Argument2> [Target1] [Target2] [Argument...]
 ```
 Commands can be typed in the Torch Console for server hosts or in the chat for players on the server. Additionally the commands can also be typed in the Torch chat interface.
 
-One should always remember that these commands are powerful tools that affect blocks and grids on a serverwide scale and should be used with caution.
+One should always remember that these commands are powerfull tools that affect blocks and grids on a server wide scale and should be used with caution.
 
 ## Blocks 
-The blocks base command is used in manipulating a block's current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type or subtype name is used.
+The blocks base command is used to manipulating blocks current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type of subtype name is used.
 
 ```
-!blocks <State> <SearchType> <TypeName>
+!blocks <State> <Condition> <Value>
 ```
 ### Definitions
 
-* **State** - State is the desired state you wish to see the blocks in; on or off.
-* **SearchType** - Searchtype is the type of search type you want to filter the blocks down to; type or subtype.
-* **TypeName** - Name of the type of blocks you want to turn on or off, options too numerous to mention here.
+* **State** - State is the desired state you wish to set the blocks in; `on` or `off`.
+* **Condition** - Searchtype is the type of filter used to select the blocks to be manipulated; type or subtype.
+  * `type <Value>` - Any block that match the specified type in `<Value>`. `<Value>` can be any type name.
+  * `subtype <Value>` - Any block that match the specified sub-type in `<Value>`. `<Value>` can be any sub-type name.
 
 ### Examples
 
@@ -39,6 +39,9 @@ Example: Turning all landing gear blocks of a specific subtype 'LargeBlockLandin
 ```
 !blocks off subtype LargeBlockLandingGear
 ```
+
+
+
 ## Cleanup 
 The cleanup base command is used to permanently delete (cleanup undesired) grids in the game world.
 
@@ -65,7 +68,25 @@ Do not type `!cleanup` by itself, it will delete all grids. Make sure your comma
   * `ownedby` - owned by the matching name.
 
 
+### Examples
 
+Example: This will tell you how many grids have the item subtype of Landing Gear that are Large. ( "LandingGear" is a TYPE, 
+    "LargeBlockLandingGear" is a SUBTYPE )
+```
+!cleanup scan hassubtype LargeBlockLandingGear
+```
+Example: This will delete all grids that DO NOT contain the TYPE "LandingGear"
+```
+!cleanup delete notype LandingGear
+```
+Example: This will tell you how many grids contain less than 200 blocks.
+```
+!cleanup scan blockslessthan 200
+```
+Example: This will delete any grids that are not owned by any faction.
+```
+!Cleanup delete ownedby nobody
+```
 # Original Contribution by zombiethoughts
 List of commands
 (All commands are typed using the Torch console or ingame using the chat feature.)
