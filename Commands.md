@@ -50,7 +50,7 @@ The cleanup base command is used to permanently delete (cleanup undesired) grids
 Do not type `!cleanup` by itself, it will delete all grids. Make sure your commands are typed perfectly, or bad things will happen.
 
 ```
-!blocks <Attribute> <Condition> <Value>
+!cleanup <Attribute> <Condition> <Value>
 ```
 
 ### Definitions
