@@ -12,11 +12,11 @@ List of commands
 
 Examples:
 
-"!blocks on type LandingGear"
+"!blocks off type LandingGear"
 
   --This will turn off all LandingGear
 
-"!blocks on subtype LargeBlockLandingGear"
+"!blocks off subtype LargeBlockLandingGear"
 
   --This will turn off only Landing Gear that is of the Large Block type.
 
