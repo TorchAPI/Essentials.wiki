@@ -1,8 +1,8 @@
 # Essential Commands
-This is a list of essentials commands. Each command with it's arguments will be briefly introduced followed by examples of usage.
-A command always start with the exclamation sign with by a base command followed by arguments.
+This is a list of essentials commands made by players. The wiki is created from the understanding at a player level and is not a documentation by the developer. Each command with it's arguments will be briefly introduced followed by examples of usage.
+A command always starts with a exclamation sign and a base command with an arguments optionally followed by conditions and values.
 ```
-![BaseCommand] <Argument1> <Argument2> [Target1] [Target2] [Argument...]
+![BaseCommand] <Argument> (Condition) <Value>
 ```
 Commands can be typed in the Torch Console for server hosts or in the chat for players on the server. Additionally the commands can also be typed in the Torch chat interface.
 
@@ -12,7 +12,7 @@ One should always remember that these commands are powerfull tools that affect b
 The blocks base command is used to manipulating blocks current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type of subtype name is used.
 
 ```
-!blocks <State> <Condition> <Value>
+!blocks <State> (Condition) <Value>
 ```
 ### Definitions
 
@@ -50,12 +50,12 @@ The cleanup base command is used to permanently delete (cleanup undesired) grids
 Do not type `!cleanup` by itself, it will delete all grids. Make sure your commands are typed perfectly, or bad things will happen.
 
 ```
-!cleanup <Attribute> <Condition> <Value>
+!cleanup <Argument> (Condition) <Value>
 ```
 
 ### Definitions
 
-* **Attribute** - Attribute is the attribute you want to give your cleanup. It is suggested to always use `scan` before you do a `delete` to avoid permanently deleting your favorite grids (Ships & Stations).
+* **Argument** - Attribute is the attribute you want to give your cleanup. It is suggested to always use `scan` before you do a `delete` to avoid permanently deleting your favorite grids (Ships & Stations).
   * `scan` - Find grids matching the given conditions. Returns the number of entities found in chat.
   * `delete` - Permanently deletes grids matching the given conditions. Returns the number of entities deleted in chat.
 * **Condition** - The condition a grid should fulfill to be included in the cleanup.
@@ -86,6 +86,40 @@ Example: This will tell you how many grids contain less than 200 blocks.
 Example: This will delete any grids that are not owned by any faction.
 ```
 !Cleanup delete ownedby nobody
+```
+
+## Entities
+The entities base command is used to manipulate entities in the game world. The `Find` argument is usually used to find an entity's ID which can then be used with the other commands; `stop` and `delete`. `Refresh` can be used to refresh all entities in visual range of the user.
+```
+!entities <Argument> (Condition) <Value>
+```
+
+### Definitions
+
+* **Argument** - Attribute is the attribute you want to give your entities.
+  * `refresh` - Resyncs all entities for the player running the command. (fixes item desync/mismatches too!)
+  * `find <Value>` - Find entities with the given `<Value>` in their name. `<Value>` can be any text.
+  * `stop <Value>` - Stops an entity from moving. `<Value>` can be any entity ID.
+  * `delete <Value>` - Permanently deletes an entity. `<Value>` can be any entity ID.
+  
+
+### Examples
+
+Example: This will list all entities with the text "grid" in their name. This is useful in listing all grids that haven't been renamed. It's very useful when you name all your grids, so you can find grids you haven't named/made.
+```
+!entities find grid
+```
+Example: This command will find all entities with the text "cargo" in their name. So if you renamed your Cargo Ship grid to something with cargo in the name, it would display the entity id of that grid.
+```
+!entities find cargo
+```
+Example: This is useful when you have already found the entity id number from the previous find command. Lets say you lost your ship, but it is still moving away from you. This will allow you to stop the entity's movement, making it easier to catch up to.
+```
+!entities stop 1234
+```
+Example: This will delete the entity with the entityid number given. Lost your ship, but don't want it anymore? Find your entityid and use this command to remove it from existence.
+```
+!entities delete 1234
 ```
 # Original Contribution by zombiethoughts
 List of commands
