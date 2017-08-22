@@ -1,9 +1,9 @@
 
 # Essential Commands
 This is a list of essentials commands. Each command with it's arguments will be briefly introduced followed by examples of usage.
-A command always start with the exclamation sign with by a base command followed by arguments.
+A command always start with the exclamation sign with by a base command followed by arguments and conditions.
 ```
-![BaseCommand] <Argument1> <Argument2> [Target1] [Target2] [Argument...]
+![BaseCommand] <Argument> <Condition> <Value>
 ```
 Commands can be typed in the Torch Console for server hosts or in the chat for players on the server. Additionally the commands can also be typed in the Torch chat interface.
 
