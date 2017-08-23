@@ -1,6 +1,6 @@
 # Essential Commands
 This is a list of essentials commands made by players. The wiki is created from the understanding at a player level and is not a documentation by the developer. Each command with it's arguments will be briefly introduced followed by examples of usage.
-A command always starts with an exclamation sign and a base command with an arguments optionally followed by conditions and values.
+A command always starts with an exclamation sign and a base command with arguments optionally followed by conditions and values.
 ```
 ![BaseCommand] <Argument> (Condition) <Value>
 ```
@@ -9,7 +9,7 @@ Commands can be typed in the Torch Console for server hosts or in the chat for p
 One should always remember that these commands are powerful tools that affect blocks and grids on a server wide scale and should be used with caution.
 
 ## Blocks 
-The blocks base command is used to manipulate a blocks current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type or subtype name is used.
+The blocks base command is used to manipulate a block's current configuration. Currently it only supports turning blocks on or off. To select which blocks are turned on or off a type or subtype name is used.
 
 ```
 !blocks <State> (Condition) <Value>
@@ -23,19 +23,19 @@ The blocks base command is used to manipulate a blocks current configuration. Cu
 
 ### Examples
 
-Example: Turning all landing gear blocks on.
+Example: Turn all landing gear blocks on.
 ```
 !blocks on type LandingGear
 ```
-Example: Turning all landing gear blocks of a specific subtype 'LargeBlockLandingGear' on.
+Example: Turn all landing gear blocks of a specific subtype 'LargeBlockLandingGear' on.
 ```
 !blocks on subtype LargeBlockLandingGear
 ```
-Example: Turning all landing gear blocks off.
+Example: Turn all landing gear blocks off.
 ```
 !blocks off type LandingGear
 ```
-Example: Turning all landing gear blocks of a specific subtype 'LargeBlockLandingGear' off.
+Example: Turn all landing gear blocks of a specific subtype 'LargeBlockLandingGear' off.
 ```
 !blocks off subtype LargeBlockLandingGear
 ```
@@ -55,14 +55,14 @@ Do not type `!cleanup` by itself, it will delete all grids. Make sure your comma
 
 ### Definitions
 
-* **Argument** - Attribute is the attribute you want to give your cleanup. It is suggested to always use `scan` before you do a `delete` to avoid permanently deleting your favorite grids (Ships & Stations).
+* **Argument** - Is the attribute you want to give your cleanup. It is suggested to always use `scan` before you do a `delete` to avoid permanently deleting your favorite grids (Ships & Stations).
   * `scan` - Find grids matching the given conditions. Returns the number of entities found in chat.
   * `delete` - Permanently deletes grids matching the given conditions. Returns the number of entities deleted in chat.
 * **Condition** - The condition a grid should fulfill to be included in the cleanup.
-  * `hastype <Value>` - Any grid with block that match the type specified in `<Value>`. `<Value>` can be any type name.
-  * `notype <Value>` - Any grid that has no block that match the type specified in `<Value>`. `<Value>` can be any type name.
-  * `hassubtype <Value>` - Any grid that has a block that match the sub-type specified in `<Value>`. `<Value>` can be any sub-type name.
-  * `nosubtype <Value>` - Any grid that has no block that match the sub-type specified in `<Value>`. `<Value>` can be any sub-type name.
+  * `hastype <Value>` - Any grid with a block that matches the type specified in `<Value>`. `<Value>` can be any type name.
+  * `notype <Value>` - Any grid that has no block that matches the type specified in `<Value>`. `<Value>` can be any type name.
+  * `hassubtype <Value>` - Any grid that has a block that matches the sub-type specified in `<Value>`. `<Value>` can be any sub-type name.
+  * `nosubtype <Value>` - Any grid that has no block that matches the sub-type specified in `<Value>`. `<Value>` can be any sub-type name.
   * `blockslessthan <Value>` - with block counts less than this. `<Value>` can be any integer.
   * `blocksgreaterthan <Value>` - with block counts greater than this. `<Value>` can be any integer.
   * `ownedby` - owned by the matching name. `<Value>` can be any owner name including 'nobody'.
@@ -109,11 +109,11 @@ Example: This will list all entities with the text "grid" in their name. This is
 ```
 !entities find grid
 ```
-Example: This command will find all entities with the text "cargo" in their name. So if you renamed your Cargo Ship grid to something with cargo in the name, it would display the entity id of that grid.
+Example: This command will find all entities with the text "cargo" in their name. So, if you renamed your Cargo Ship grid to something with cargo in the name, it would display the entity id of that grid.
 ```
 !entities find cargo
 ```
-Example: This is useful when you have already found the entity id number from the previous find command. Lets say you lost your ship, but it is still moving away from you. This will allow you to stop the entity's movement, making it easier to catch up to.
+Example: This is useful when you have already found the entity id number from the previous find command. Let's say you lost your ship, but it is still moving away from you. This will allow you to stop the entity's movement, making it easier to catch up to.
 ```
 !entities stop 1234
 ```
