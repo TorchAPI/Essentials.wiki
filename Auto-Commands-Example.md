@@ -5,5 +5,5 @@ Auto Commands Example:
 	<Command>!say More info about us you can find on
         www.rebels-games.com</Command> <!-- command/text - one or multiline -->
 	<DueTime>600</DueTime> <!-- after server start in seconds -->
-	<Period>3300</Period> <!-- repeat every in seconds -->
+	<Period>3300</Period> <!-- repeat every n seconds -->
 </AutoCommand>
