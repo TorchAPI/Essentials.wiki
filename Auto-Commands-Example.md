@@ -1,6 +1,8 @@
 Auto Commands Example:
 ```xml
-    `> Example of autorestart scheduled`
+
+    > Example of autorestart scheduled (DONT COPY THIS LINE)
+
     <AutoCommand>
       <Enabled>true</Enabled>
       <Name>AutoRestartScheduled12:00</Name>
@@ -22,7 +24,9 @@ Auto Commands Example:
         </CommandStep>
       </Steps>
     </AutoCommand>
-    `> Example of Loop messages`
+
+    > Example of Loop messages (DONT COPY THIS LINE)
+
     <AutoCommand>
       <Enabled>true</Enabled>
       <Name>Messages</Name>
