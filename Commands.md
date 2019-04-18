@@ -227,6 +227,7 @@ Player Commands:
 
 "!say"			//Say a message as the server.
 "!tp"			//Teleport from here to there.
+"!tpto"			//Teleport directly to there.
 "!w"			//Send a private message to another player. (whisper)
 "!kick"			//Kick a player from the server. (Temporary ban, 20minutes or until server restart, !unban will not work on a kicked player)
 "!ban"			//Bans a player.
@@ -249,5 +250,8 @@ None needed except teleport and whisper command?
 
 "!tp me you"		//Teleports the user 'me' to the user 'you'
 "!tp you me"		//Reverse the names for opposite effect. Teleports the user 'you' to 'me'
+
+"!tpto you"		//Teleports the user 'me' to the user 'you' without writing 'me'
+"!tpto you me"		//Teleports the user 'me' to the user 'you'. This is the same as !tp with the parameters reversed
 
 "!w username message"   //Sends a private message to the user.
